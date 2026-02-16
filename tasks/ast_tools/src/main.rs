@@ -186,20 +186,20 @@
 
 use std::fs;
 
-use bpaf::{Bpaf, Parser};
-use quote::quote;
-use rayon::prelude::*;
+pub use bpaf::{Bpaf, Parser};
+pub use quote::quote;
+pub use rayon::prelude::*;
 
 mod codegen;
-mod derives;
-mod generators;
-mod logger;
-mod output;
-mod parse;
-mod schema;
-mod utils;
+pub mod derives;
+pub mod generators;
+pub mod logger;
+pub mod output;
+pub mod parse;
+pub mod schema;
+pub mod utils;
 
-use codegen::{Codegen, Runner, get_runners};
+pub use codegen::{Codegen, Runner, get_runners};
 use derives::Derive;
 use generators::Generator;
 use logger::{log, log_failed, log_result, log_success, logln};
